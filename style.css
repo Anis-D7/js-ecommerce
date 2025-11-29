@@ -1,0 +1,59 @@
+/* General Setup */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+#product-container {
+    display: grid;
+    /* This makes it responsive: items will resize automatically */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* The Individual Card */
+.product-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Image Control */
+.product-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain; /* Keeps the image from looking squished */
+    margin-bottom: 10px;
+} 
+.filter-bar{
+    text-align: center;
+    margin: 20px 0;
+}
+.filter-bar button{
+    padding:10px 20px;
+    margin: 0  5px ;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border:none;
+    border: radius 5px;
+    font-size: 16px; 
+}
+.filter-bar button:hover{
+    background-color: #555;
+}
+#search-input{
+    padding: 10px;
+    width:200px;
+    margin-right:  10px;
+border: 1px solid #333;
+border-radius: 5px;
+
+}
+
+

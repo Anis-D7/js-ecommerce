@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<h1> My E-Commerce Store</h1> 
+<P id="cart-count" onclick="showCart()" style="cursor: pointer;" >Cart:0</P>
+<body>
+    
+    <main>
+              <div class="filter-bar">
+                <input type="text" id="search-input" placeholder="Search products...">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('men\'s clothing')">Men</button>
+    <button onclick="filterProducts('women\'s clothing')">Women</button>
+    <button onclick="filterProducts('electronics')">Electronics</button>
+    <button onclick="filterProducts('jewelery')">Jewelry</button> 
+    
+    
+</div>
+
+        <div class="container">
+            <div id="product-container">
+            </div>
+        </div>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Store</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
